@@ -1,0 +1,15 @@
+,Unnamed: 0,disease,Unnamed: 2,Unnamed: 3,Unnamed: 4
+0,1,Breast Neoplasms,,,50     #乳腺肿瘤
+1,2,Colon Neoplasms,,,91     #结肠肿瘤
+2,3,Colonic Neoplasms,,,92    #结肠肿瘤
+3,4,Esophageal Neoplasms,,,126  #食管肿瘤
+4,5,Glioblastoma,,,145        #胶质母细胞瘤
+5,6,Head and Neck Neoplasms,,,159   #头颈部肿瘤
+6,7,"Carcinoma, Hepatocellular",,,59   #肝细胞癌
+7,8,Lung Neoplasms,,,236       #肺部肿瘤
+8,9,Lymphoma,,,240         #淋巴瘤
+9,10,Medulloblastoma,,,252   #髓母细胞瘤
+10,11,Meningioma,,,254     #脑膜瘤
+11,12,Multiple Myeloma,,,260  #多发性骨髓瘤
+12,13,Prostate Neoplasms,,,327  #前列腺肿瘤
+13,14,Kidney Neoplasms,,,205    #肾脏肿瘤
